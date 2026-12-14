@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 p11-kit
 =======
 
@@ -19,6 +18,6 @@ module load p11-kit/0.25.3-GCCcore-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|p11-kit/0.25.3-GCCcore-12.3.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|p11-kit/0.25.3-GCCcore-12.3.0|x|x|x|x|x|x|x|x|

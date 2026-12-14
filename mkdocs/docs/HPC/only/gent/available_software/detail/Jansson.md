@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 Jansson
 =======
 
@@ -19,6 +18,6 @@ module load Jansson/2.14-GCC-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|Jansson/2.14-GCC-12.3.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|Jansson/2.14-GCC-12.3.0|x|x|x|x|x|x|x|x|

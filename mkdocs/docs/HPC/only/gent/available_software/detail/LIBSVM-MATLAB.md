@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 LIBSVM-MATLAB
 =============
 
@@ -19,6 +18,6 @@ module load LIBSVM-MATLAB/3.30-GCCcore-11.3.0-MATLAB-2022b-r5
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|LIBSVM-MATLAB/3.30-GCCcore-11.3.0-MATLAB-2022b-r5|-|-|-|-|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|LIBSVM-MATLAB/3.30-GCCcore-11.3.0-MATLAB-2022b-r5|-|-|-|-|-|x|x|-|

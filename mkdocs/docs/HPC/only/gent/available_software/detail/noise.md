@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 noise
 =====
 
@@ -19,6 +18,6 @@ module load noise/1.2.2-gfbf-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|noise/1.2.2-gfbf-2023a|-|x|-|x|-|-|-|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|noise/1.2.2-gfbf-2023a|-|x|-|x|-|-|-|-|

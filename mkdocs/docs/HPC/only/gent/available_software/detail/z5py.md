@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 z5py
 ====
 
@@ -19,6 +18,6 @@ module load z5py/2.0.17-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|z5py/2.0.17-foss-2023a|-|x|-|x|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|z5py/2.0.17-foss-2023a|-|x|-|x|-|x|x|x|

@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 GlobalArrays
 ============
 
@@ -19,6 +18,6 @@ module load GlobalArrays/5.8.2-iomkl-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|GlobalArrays/5.8.2-iomkl-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|GlobalArrays/5.8.2-iomkl-2023a|x|x|x|x|x|x|x|-|

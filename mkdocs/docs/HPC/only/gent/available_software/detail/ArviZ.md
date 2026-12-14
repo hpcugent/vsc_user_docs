@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 ArviZ
 =====
 
@@ -19,7 +18,7 @@ module load ArviZ/0.21.0-foss-2024a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|ArviZ/0.21.0-foss-2024a|x|x|x|x|x|x|x|
-|ArviZ/0.16.1-foss-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|ArviZ/0.21.0-foss-2024a|x|x|x|x|x|x|x|x|
+|ArviZ/0.16.1-foss-2023a|x|x|x|x|x|x|x|x|

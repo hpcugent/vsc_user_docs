@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 MaxBin
 ======
 
@@ -19,6 +18,6 @@ module load MaxBin/2.2.7-gompi-2023a-Python-2.7.18
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|MaxBin/2.2.7-gompi-2023a-Python-2.7.18|x|x|x|-|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|MaxBin/2.2.7-gompi-2023a-Python-2.7.18|x|x|x|-|x|x|x|x|

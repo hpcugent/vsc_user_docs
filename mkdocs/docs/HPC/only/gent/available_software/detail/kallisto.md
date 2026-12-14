@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 kallisto
 ========
 
@@ -19,7 +18,7 @@ module load kallisto/0.51.1-gompi-2024a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|kallisto/0.51.1-gompi-2024a|x|x|x|x|x|x|x|
-|kallisto/0.51.1-gompi-2023a|-|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|kallisto/0.51.1-gompi-2024a|x|x|x|x|x|x|x|x|
+|kallisto/0.51.1-gompi-2023a|-|x|x|x|x|x|x|x|

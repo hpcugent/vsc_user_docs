@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 NextPolish
 ==========
 
@@ -19,6 +18,6 @@ module load NextPolish/1.4.1-GCC-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|NextPolish/1.4.1-GCC-12.3.0|-|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|NextPolish/1.4.1-GCC-12.3.0|-|x|x|x|x|x|x|-|

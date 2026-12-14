@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 napari-denoiseg
 ===============
 
@@ -19,6 +18,6 @@ module load napari-denoiseg/0.0.1-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|napari-denoiseg/0.0.1-foss-2023a|-|x|-|x|-|-|-|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|napari-denoiseg/0.0.1-foss-2023a|-|x|-|x|-|-|-|-|

@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 rclone
 ======
 
@@ -19,8 +18,8 @@ module load rclone/1.68.1
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|rclone/1.68.1|x|x|x|x|x|x|x|
-|rclone/1.66.0|x|-|-|x|-|x|x|
-|rclone/1.65.2|x|x|-|x|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|rclone/1.68.1|x|x|x|x|x|x|x|-|
+|rclone/1.66.0|x|-|-|x|-|x|x|-|
+|rclone/1.65.2|x|x|-|x|-|x|x|-|

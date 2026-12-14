@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 cddlib
 ======
 
@@ -19,6 +18,6 @@ module load cddlib/0.94m-GCCcore-13.2.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|cddlib/0.94m-GCCcore-13.2.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|cddlib/0.94m-GCCcore-13.2.0|x|x|x|x|x|x|x|x|

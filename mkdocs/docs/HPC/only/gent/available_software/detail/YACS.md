@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 YACS
 ====
 
@@ -19,6 +18,6 @@ module load YACS/0.1.8-GCCcore-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|YACS/0.1.8-GCCcore-12.3.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|YACS/0.1.8-GCCcore-12.3.0|x|x|x|x|x|x|x|x|

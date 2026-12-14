@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 filevercmp
 ==========
 
@@ -19,6 +18,6 @@ module load filevercmp/20191210-GCCcore-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|filevercmp/20191210-GCCcore-12.3.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|filevercmp/20191210-GCCcore-12.3.0|x|x|x|x|x|x|x|x|

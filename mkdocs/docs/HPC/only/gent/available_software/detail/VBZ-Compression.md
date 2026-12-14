@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 VBZ-Compression
 ===============
 
@@ -19,6 +18,6 @@ module load VBZ-Compression/1.0.3-gompi-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|VBZ-Compression/1.0.3-gompi-2023a|-|x|-|x|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|VBZ-Compression/1.0.3-gompi-2023a|-|x|-|x|-|x|x|x|

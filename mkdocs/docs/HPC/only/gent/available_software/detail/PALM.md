@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 PALM
 ====
 
@@ -19,6 +18,6 @@ module load PALM/23.10-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|PALM/23.10-foss-2023a|-|x|-|x|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|PALM/23.10-foss-2023a|-|x|-|x|-|x|x|x|

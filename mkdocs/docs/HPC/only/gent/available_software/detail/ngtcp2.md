@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 ngtcp2
 ======
 
@@ -19,6 +18,6 @@ module load ngtcp2/1.2.0-GCC-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|ngtcp2/1.2.0-GCC-12.3.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|ngtcp2/1.2.0-GCC-12.3.0|x|x|x|x|x|x|x|x|

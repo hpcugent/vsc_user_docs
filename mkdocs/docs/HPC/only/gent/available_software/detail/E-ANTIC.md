@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 E-ANTIC
 =======
 
@@ -19,6 +18,6 @@ module load E-ANTIC/2.0.2-gfbf-2023b
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|E-ANTIC/2.0.2-gfbf-2023b|-|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|E-ANTIC/2.0.2-gfbf-2023b|-|x|x|x|x|x|x|x|

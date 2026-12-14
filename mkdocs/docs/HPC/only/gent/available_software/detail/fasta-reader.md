@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 fasta-reader
 ============
 
@@ -19,6 +18,6 @@ module load fasta-reader/3.0.2-GCC-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|fasta-reader/3.0.2-GCC-12.3.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|fasta-reader/3.0.2-GCC-12.3.0|x|x|x|x|x|x|x|-|

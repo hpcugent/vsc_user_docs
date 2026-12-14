@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 Mash
 ====
 
@@ -19,7 +18,7 @@ module load Mash/2.3-GCC-13.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|Mash/2.3-GCC-13.3.0|x|x|x|x|x|x|x|
-|Mash/2.3-GCC-12.3.0|-|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|Mash/2.3-GCC-13.3.0|x|x|x|x|x|x|x|x|
+|Mash/2.3-GCC-12.3.0|-|x|x|x|x|x|x|x|

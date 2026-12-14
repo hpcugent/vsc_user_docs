@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 lifelines
 =========
 
@@ -19,7 +18,7 @@ module load lifelines/0.29.0-gfbf-2023b
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|lifelines/0.29.0-gfbf-2023b|x|x|x|x|x|x|x|
-|lifelines/0.28.0-gfbf-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|lifelines/0.29.0-gfbf-2023b|x|x|x|x|x|x|x|x|
+|lifelines/0.28.0-gfbf-2023a|x|x|x|x|x|x|x|x|

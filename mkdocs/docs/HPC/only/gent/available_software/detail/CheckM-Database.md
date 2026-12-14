@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 CheckM-Database
 ===============
 
@@ -19,6 +18,6 @@ module load CheckM-Database/2015_01_16
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|CheckM-Database/2015_01_16|-|x|-|x|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|CheckM-Database/2015_01_16|-|x|-|x|-|x|x|-|

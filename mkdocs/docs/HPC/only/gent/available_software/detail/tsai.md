@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 tsai
 ====
 
@@ -19,6 +18,6 @@ module load tsai/0.3.9-foss-2023b
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|tsai/0.3.9-foss-2023b|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|tsai/0.3.9-foss-2023b|x|x|x|x|x|x|x|x|

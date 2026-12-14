@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 PyStan
 ======
 
@@ -19,6 +18,6 @@ module load PyStan/3.10.0-foss-2024a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|PyStan/3.10.0-foss-2024a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|PyStan/3.10.0-foss-2024a|x|x|x|x|x|x|x|x|

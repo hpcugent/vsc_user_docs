@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 CIRCE
 =====
 
@@ -19,6 +18,6 @@ module load CIRCE/0.3.4-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|CIRCE/0.3.4-foss-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|CIRCE/0.3.4-foss-2023a|x|x|x|x|x|x|x|x|

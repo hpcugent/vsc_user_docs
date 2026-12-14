@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 VarScan
 =======
 
@@ -19,6 +18,6 @@ module load VarScan/2.4.4-Java-11
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|VarScan/2.4.4-Java-11|-|x|-|x|-|-|-|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|VarScan/2.4.4-Java-11|-|x|-|x|-|-|-|-|

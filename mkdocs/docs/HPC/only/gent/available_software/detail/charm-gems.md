@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 charm-gems
 ==========
 
@@ -19,6 +18,6 @@ module load charm-gems/1.3.3-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|charm-gems/1.3.3-foss-2023a|x|x|-|x|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|charm-gems/1.3.3-foss-2023a|x|x|-|x|-|x|x|x|
