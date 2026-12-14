@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 OSU-Micro-Benchmarks
 ====================
 

@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 Simple-DFTD3
 ============
 

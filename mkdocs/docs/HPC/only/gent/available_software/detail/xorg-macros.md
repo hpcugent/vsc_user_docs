@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 xorg-macros
 ===========
 

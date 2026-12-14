@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 mallard-ducktype
 ================
 

@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 connected-components-3d
 =======================
 

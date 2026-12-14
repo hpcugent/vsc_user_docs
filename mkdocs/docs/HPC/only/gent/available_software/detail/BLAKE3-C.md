@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 BLAKE3-C
 ========
 

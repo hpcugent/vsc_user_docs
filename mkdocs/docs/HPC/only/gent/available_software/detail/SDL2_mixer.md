@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 SDL2_mixer
 ==========
 

@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 help2man
 ========
 
