@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 intervaltree-python
 ===================
 
