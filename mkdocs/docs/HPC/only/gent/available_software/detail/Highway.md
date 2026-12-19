@@ -13,12 +13,13 @@ The overview below shows which Highway installations are available per HPC-UGent
 To start using Highway, load one of these modules using a `module load` command like:
 
 ```shell
-module load Highway/1.0.7-GCCcore-13.2.0
+module load Highway/1.2.0-GCCcore-13.3.0
 ```
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
 | |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|Highway/1.2.0-GCCcore-13.3.0|-|x|-|-|-|-|-|-|
 |Highway/1.0.7-GCCcore-13.2.0|x|x|x|x|x|x|x|x|
 |Highway/1.0.4-GCCcore-12.3.0|x|x|x|x|x|x|x|x|
