@@ -21,3 +21,4 @@ module load pre-commit/4.6.0-GCCcore-15.2.0
 | |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |pre-commit/4.6.0-GCCcore-15.2.0|x|x|x|x|x|x|x|x|
+|pre-commit/4.3.0-GCCcore-13.3.0|-|x|-|-|-|-|-|-|

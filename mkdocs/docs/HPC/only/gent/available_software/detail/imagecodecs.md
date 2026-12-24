@@ -13,12 +13,13 @@ The overview below shows which imagecodecs installations are available per HPC-U
 To start using imagecodecs, load one of these modules using a `module load` command like:
 
 ```shell
-module load imagecodecs/2024.6.1-foss-2023b
+module load imagecodecs/2024.12.30-foss-2024a
 ```
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
 | |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|imagecodecs/2024.12.30-foss-2024a|-|x|-|-|-|-|-|-|
 |imagecodecs/2024.6.1-foss-2023b|x|x|x|x|x|x|x|x|
 |imagecodecs/2024.1.1-foss-2023a|x|x|x|x|x|x|x|x|
