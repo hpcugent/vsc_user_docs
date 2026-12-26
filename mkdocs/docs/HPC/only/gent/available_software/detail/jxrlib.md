@@ -21,5 +21,6 @@ module load jxrlib/2019.10.9-GCCcore-14.2.0
 | |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |jxrlib/2019.10.9-GCCcore-14.2.0|x|x|x|x|x|x|x|x|
+|jxrlib/2019.10.9-GCCcore-13.3.0|-|x|-|-|-|-|-|-|
 |jxrlib/1.1-GCCcore-13.2.0|x|x|x|x|x|x|x|x|
 |jxrlib/1.1-GCCcore-12.3.0|x|x|x|x|x|x|x|x|
