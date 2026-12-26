@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 gomkl
 =====
 
@@ -19,7 +18,7 @@ module load gomkl/2023b
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|gomkl/2023b|x|x|x|x|x|x|x|
-|gomkl/2023a|-|x|-|x|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|gomkl/2023b|x|x|x|x|x|x|x|x|
+|gomkl/2023a|-|x|-|x|-|x|x|-|

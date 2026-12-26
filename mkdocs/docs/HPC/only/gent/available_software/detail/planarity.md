@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 planarity
 =========
 
@@ -19,6 +18,6 @@ module load planarity/3.0.2.0-GCC-13.2.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|planarity/3.0.2.0-GCC-13.2.0|-|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|planarity/3.0.2.0-GCC-13.2.0|-|x|x|x|x|x|x|x|

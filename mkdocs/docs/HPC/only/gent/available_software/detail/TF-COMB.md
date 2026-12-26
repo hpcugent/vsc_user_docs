@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 TF-COMB
 =======
 
@@ -19,6 +18,6 @@ module load TF-COMB/1.1-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|TF-COMB/1.1-foss-2023a|-|x|-|x|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|TF-COMB/1.1-foss-2023a|-|x|-|x|-|x|x|x|

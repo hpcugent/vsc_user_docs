@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 SIRIUS
 ======
 
@@ -19,6 +18,6 @@ module load SIRIUS/7.5.2-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|SIRIUS/7.5.2-foss-2023a|-|x|-|x|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|SIRIUS/7.5.2-foss-2023a|-|x|-|x|-|x|x|x|

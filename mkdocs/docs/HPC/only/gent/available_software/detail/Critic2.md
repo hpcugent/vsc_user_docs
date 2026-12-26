@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 Critic2
 =======
 
@@ -19,6 +18,6 @@ module load Critic2/1.2-foss-2024a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|Critic2/1.2-foss-2024a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|Critic2/1.2-foss-2024a|x|x|x|x|x|x|x|x|

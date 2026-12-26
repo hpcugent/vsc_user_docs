@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 scrublet
 ========
 
@@ -14,11 +13,12 @@ The overview below shows which scrublet installations are available per HPC-UGen
 To start using scrublet, load one of these modules using a `module load` command like:
 
 ```shell
-module load scrublet/0.2.3-foss-2023a
+module load scrublet/0.2.3-foss-2024a
 ```
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|scrublet/0.2.3-foss-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|scrublet/0.2.3-foss-2024a|-|x|-|-|-|-|-|-|
+|scrublet/0.2.3-foss-2023a|x|x|x|x|x|x|x|x|

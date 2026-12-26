@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 CSBDeep
 =======
 
@@ -19,6 +18,6 @@ module load CSBDeep/0.7.4-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|CSBDeep/0.7.4-foss-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|CSBDeep/0.7.4-foss-2023a|x|x|x|x|x|x|x|x|

@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 VisCello
 ========
 
@@ -19,6 +18,6 @@ module load VisCello/1.0.0-foss-2023a-R-4.3.2
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|VisCello/1.0.0-foss-2023a-R-4.3.2|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|VisCello/1.0.0-foss-2023a-R-4.3.2|x|x|x|x|x|x|x|x|

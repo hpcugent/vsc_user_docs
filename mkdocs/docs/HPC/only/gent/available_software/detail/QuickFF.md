@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 QuickFF
 =======
 
@@ -19,6 +18,6 @@ module load QuickFF/2.2.8-foss-2023b
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|QuickFF/2.2.8-foss-2023b|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|QuickFF/2.2.8-foss-2023b|x|x|x|x|x|x|x|x|

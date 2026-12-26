@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 scalescape
 ==========
 
@@ -19,6 +18,6 @@ module load scalescape/0.0.0.9000-20220318-foss-2023a-R-4.3.2
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|scalescape/0.0.0.9000-20220318-foss-2023a-R-4.3.2|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|scalescape/0.0.0.9000-20220318-foss-2023a-R-4.3.2|x|x|x|x|x|x|x|x|

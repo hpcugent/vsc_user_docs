@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 CDBtools
 ========
 
@@ -19,6 +18,6 @@ module load CDBtools/0.99-GCC-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|CDBtools/0.99-GCC-12.3.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|CDBtools/0.99-GCC-12.3.0|x|x|x|x|x|x|x|x|

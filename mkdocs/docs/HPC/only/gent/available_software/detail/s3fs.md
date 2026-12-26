@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 s3fs
 ====
 
@@ -14,11 +13,12 @@ The overview below shows which s3fs installations are available per HPC-UGent Ti
 To start using s3fs, load one of these modules using a `module load` command like:
 
 ```shell
-module load s3fs/2023.12.2-foss-2023a
+module load s3fs/2024.9.0-foss-2024a
 ```
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|s3fs/2023.12.2-foss-2023a|-|x|-|x|-|-|-|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|s3fs/2024.9.0-foss-2024a|-|x|-|-|-|-|-|-|
+|s3fs/2023.12.2-foss-2023a|-|x|-|x|-|-|-|-|

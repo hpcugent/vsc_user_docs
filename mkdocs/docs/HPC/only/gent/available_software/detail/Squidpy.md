@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 Squidpy
 =======
 
@@ -19,6 +18,6 @@ module load Squidpy/1.4.1-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|Squidpy/1.4.1-foss-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|Squidpy/1.4.1-foss-2023a|x|x|x|x|x|x|x|x|

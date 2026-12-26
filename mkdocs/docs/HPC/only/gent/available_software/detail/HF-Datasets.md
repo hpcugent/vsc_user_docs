@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 HF-Datasets
 ===========
 
@@ -19,7 +18,7 @@ module load HF-Datasets/3.1.0-gfbf-2023b
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|HF-Datasets/3.1.0-gfbf-2023b|x|x|x|x|x|x|x|
-|HF-Datasets/2.18.0-gfbf-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|HF-Datasets/3.1.0-gfbf-2023b|x|x|x|x|x|x|x|x|
+|HF-Datasets/2.18.0-gfbf-2023a|x|x|x|x|x|x|x|-|

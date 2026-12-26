@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 freetype-py
 ===========
 
@@ -19,6 +18,6 @@ module load freetype-py/2.4.0-GCCcore-11.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|freetype-py/2.4.0-GCCcore-11.3.0|-|-|-|-|-|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|freetype-py/2.4.0-GCCcore-11.3.0|-|-|-|-|-|x|x|-|

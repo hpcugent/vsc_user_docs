@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 JsonCpp
 =======
 
@@ -19,7 +18,8 @@ module load JsonCpp/1.9.5-GCCcore-13.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|JsonCpp/1.9.5-GCCcore-13.3.0|x|x|x|x|x|x|x|
-|JsonCpp/1.9.5-GCCcore-12.3.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|JsonCpp/1.9.5-GCCcore-13.3.0|x|x|x|x|x|x|x|x|
+|JsonCpp/1.9.5-GCCcore-13.2.0|-|-|-|-|-|-|-|x|
+|JsonCpp/1.9.5-GCCcore-12.3.0|x|x|x|x|x|x|x|x|

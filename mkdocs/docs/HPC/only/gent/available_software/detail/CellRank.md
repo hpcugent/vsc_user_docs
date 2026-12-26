@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 CellRank
 ========
 
@@ -14,12 +13,13 @@ The overview below shows which CellRank installations are available per HPC-UGen
 To start using CellRank, load one of these modules using a `module load` command like:
 
 ```shell
-module load CellRank/2.0.2-foss-2023a-CUDA-12.1.1
+module load CellRank/2.0.7-foss-2024a
 ```
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|CellRank/2.0.2-foss-2023a-CUDA-12.1.1|x|-|-|-|x|x|-|
-|CellRank/2.0.2-foss-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|CellRank/2.0.7-foss-2024a|-|x|-|-|-|-|-|-|
+|CellRank/2.0.2-foss-2023a-CUDA-12.1.1|x|-|-|-|x|x|-|-|
+|CellRank/2.0.2-foss-2023a|x|x|x|x|x|x|x|x|

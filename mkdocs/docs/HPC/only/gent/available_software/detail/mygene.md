@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 mygene
 ======
 
@@ -19,6 +18,6 @@ module load mygene/3.2.2-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|mygene/3.2.2-foss-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|mygene/3.2.2-foss-2023a|x|x|x|x|x|x|x|x|

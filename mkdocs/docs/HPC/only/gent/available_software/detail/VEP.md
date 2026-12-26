@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 VEP
 ===
 
@@ -19,6 +18,6 @@ module load VEP/113.0-GCC-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|VEP/113.0-GCC-12.3.0|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|VEP/113.0-GCC-12.3.0|x|x|x|x|x|x|x|-|

@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 SDL2_image
 ==========
 
@@ -19,6 +18,6 @@ module load SDL2_image/2.8.2-GCCcore-12.3.0
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|SDL2_image/2.8.2-GCCcore-12.3.0|-|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|SDL2_image/2.8.2-GCCcore-12.3.0|-|x|x|x|x|x|x|x|

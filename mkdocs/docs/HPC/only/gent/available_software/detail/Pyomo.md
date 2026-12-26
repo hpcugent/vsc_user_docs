@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 Pyomo
 =====
 
@@ -19,6 +18,6 @@ module load Pyomo/6.7.3-foss-2023a
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|Pyomo/6.7.3-foss-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|Pyomo/6.7.3-foss-2023a|x|x|x|x|x|x|x|x|

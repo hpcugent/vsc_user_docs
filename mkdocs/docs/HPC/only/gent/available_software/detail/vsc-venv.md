@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 vsc-venv
 ========
 
@@ -19,6 +18,6 @@ module load vsc-venv/1.0.6
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|vsc-venv/1.0.6|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|vsc-venv/1.0.6|x|x|x|x|x|x|x|-|

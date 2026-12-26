@@ -2,7 +2,6 @@
 hide:
   - toc
 ---
-
 scVelo
 ======
 
@@ -14,11 +13,12 @@ The overview below shows which scVelo installations are available per HPC-UGent 
 To start using scVelo, load one of these modules using a `module load` command like:
 
 ```shell
-module load scVelo/0.3.1-foss-2023a
+module load scVelo/0.3.4-foss-2024a
 ```
 
 *(This data was automatically generated on {{modules_last_updated}})*
 
-| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|scVelo/0.3.1-foss-2023a|x|x|x|x|x|x|x|
+| |accelgor|doduo|donphan|gallade|joltik|litleo|shinx|skiddo|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|scVelo/0.3.4-foss-2024a|-|x|-|-|-|-|-|-|
+|scVelo/0.3.1-foss-2023a|x|x|x|x|x|x|x|x|
